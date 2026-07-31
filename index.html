@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub User Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <h1>GitHub User Finder 🔍</h1>
+      <button id="themeToggleBtn" title="Toggle theme">🌙</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="usernameInput" placeholder="Enter GitHub username..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Result section: JS will fill this dynamically -->
+    <div id="result"></div>
+  </div>
+
+  <!-- Chart.js CDN - pie chart banar jonno -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
